@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="styles.css"><script src="portfolio-data.js" defer></script><script src="app.js" defer></script>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="#home"><span class="brandmark" aria-hidden="true">✿</span><span>PORTFOLIO<small>個人創作作品集</small></span></a><button class="mobile-toggle" aria-label="開啟選單" aria-expanded="false">☰</button><nav aria-label="網站導覽"><a href="#home" data-page="home">首頁</a><a href="#works" data-page="works">作品集</a><a href="#about" data-page="about">關於我</a><a href="#resume" data-page="resume">履歷</a></nav></header>
+<header class="topbar"><a class="brand" href="#home"><span class="brandmark brand-avatar" aria-hidden="true"><img src="avatar.png" alt=""></span><span>PORTFOLIO<small>個人創作作品集</small></span></a><button class="mobile-toggle" aria-label="開啟選單" aria-expanded="false">☰</button><nav aria-label="網站導覽"><a href="#home" data-page="home">首頁</a><a href="#works" data-page="works">作品集</a><a href="#about" data-page="about">關於我</a><a href="#resume" data-page="resume">履歷</a></nav></header>
 <div class="shell">
 <main id="main">
 <section class="page" id="home" aria-labelledby="hero-title">
@@ -22,4 +22,5 @@
 <dialog id="work-dialog"><button class="close" aria-label="關閉">×</button><div id="work-detail"></div></dialog>
 <dialog id="editor"><button class="close" aria-label="關閉">×</button><div class="editor-inner"><h2>編輯本機預覽</h2><p>修改只會保存在這個瀏覽器。要讓公司看到更新，請下載資料檔並更新 GitHub 上的 portfolio-data.js。不要填入不希望公開的資訊。</p><form id="edit-form"><label>姓名<input name="name" required></label><label>職稱或應徵方向<input name="role" required></label><label>個人簡介<textarea name="summary" rows="4" required></textarea></label><label>公開聯絡信箱<input name="email" type="email"></label><label>地區（選填）<input name="location"></label><label>技能（以頓號分隔）<input name="skills"></label><label>工作／專案經歷（每行一筆）<textarea name="experience" rows="3"></textarea></label><label>學歷（每行一筆）<textarea name="education" rows="2"></textarea></label><h3>作品集圖片</h3><p>可一次選取多張圖檔，或替換、重新排序現有作品。圖片會縮放到最長邊 1800 像素以利網頁載入。</p><label>新增作品圖檔<input id="add-images" type="file" accept="image/*" multiple></label><button type="button" class="secondary" id="add-empty">新增空白作品</button><div id="work-editor-list"></div><label class="check"><input type="checkbox" name="demo">顯示示範資料提醒</label><div class="actions"><button class="primary" type="submit">儲存本機預覽</button><button type="button" class="secondary" id="export-data">下載資料檔</button></div><button type="button" id="reset-data" class="quiet">恢復網站原始資料</button></form></div></dialog>
 </body></html>
+
 
